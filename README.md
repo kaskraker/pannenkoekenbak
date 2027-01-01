@@ -12,6 +12,9 @@ Lokaal: `python -m http.server 5180` in deze map.
 ## Opbouw
 `index.html` is de app-schil met de tabbalk (Kaart, Feed, Ranglijst, Ik). De kaart is `map.html`, feed en ranglijst zijn `overzicht.html`, en "Ik" is `profiel.html` (foto, naam, cijfers, eigen straten en instellingen, met een knop naar je eigen straten op de kaart). Alle drie draaien naast elkaar in de schil, zodat wisselen van tab meteen gaat en niets opnieuw laadt.
 
+## Tussen twee verkopen
+Sinds 1 januari 2027 toont `index.html` enkel een bedankpagina en zijn de gegevens uit Supabase gewist (back-up: `backup/` op Kaspers computer). Volgend jaar opnieuw starten: haal `index.html`, `map.html`, `overzicht.html`, `profiel.html`, `statistiek.html` en `beheer.html` terug uit commit `e51b3ca`, voer de sql-bestanden opnieuw uit en verhoog `version.txt`.
+
 ## Supabase instellen
 1. **Eerste keer:** `supabase.sql` en daarna `supabase-fotos.sql`.
 2. **Alles wat erbij kwam, in één keer:** `supabase-alles.sql` (status, kant/samen, feed, foto's en reacties). Mag je opnieuw uitvoeren zonder schade.
